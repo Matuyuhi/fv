@@ -15,7 +15,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/release-notes.yml':
         - 'actions/checkout@v7.0.1'
-        - 'anthropics/claude-code-action@v1.0.290'
+        - 'anthropics/claude-code-action@v1.0.294'
     '.github/workflows/release.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -30,9 +30,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'anthropics/claude-code-action@v1.0.290':
-        ref: 'v1.0.290'
-        commit: 'sha1-4411a9e9b0283becf4b924f7bce360fd7756c78c'
+    'anthropics/claude-code-action@v1.0.294':
+        ref: 'v1.0.294'
+        commit: 'sha1-8691f69327002595490e21392d8cf8d0308763df'
         owner_id: 76263028
         repo_id: 986421638
         uses:
